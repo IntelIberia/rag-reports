@@ -1,0 +1,8 @@
+Training budget 2027 (example document)
+
+The proposed training budget for 2027 is 18,000 euros, split between
+technical certifications (11,000), awareness campaigns (4,500) and
+conference attendance (2,500).
+
+Two people from the SOC will take a cloud security certification in the
+first half of the year.

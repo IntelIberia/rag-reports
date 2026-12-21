@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# the index is rebuilt from your documents
+.rag-index/
+
+# keep your own reports out of the repo
+reports/
+!examples/reports/
